@@ -79,7 +79,9 @@ Le thème reprend celui du site `ars-aeterna-website` et du dépôt
   accents et aux états.
 
 Le favicon et l’icône produit sont les fichiers officiels de l’application
-(`frontend/public/favicon.svg`, `src-tauri/icons/icon.png`).
+(`frontend/public/favicon.svg`, `src-tauri/icons/icon.png`), repris tels quels
+depuis le dépôt `via-infinita`. L’icône accompagne le wordmark dans l’en-tête et
+le pied de page, sert de `apple-touch-icon` et illustre la section « Essayer ».
 
 ## À personnaliser avant publication
 
