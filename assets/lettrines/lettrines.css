@@ -1,0 +1,77 @@
+/* Ars Aeterna — lettrines enluminées (drop caps) */
+.lettrine {
+  --lettrine-lines: 3;
+  --lettrine-line: 1.6;
+  float: left;
+  width: calc(var(--lettrine-lines) * var(--lettrine-line) * 1em);
+  height: calc(var(--lettrine-lines) * var(--lettrine-line) * 1em);
+  margin: 0.06em 0.46em 0.05em 0;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  text-indent: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+  line-height: 1;
+  shape-outside: margin-box;
+  shape-margin: 0.12em;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+.lettrine--2 { --lettrine-lines: 2; }
+.lettrine--3 { --lettrine-lines: 3; }
+.lettrine--4 { --lettrine-lines: 4; }
+.lettrine--5 { --lettrine-lines: 5; }
+.lettrine--a, .lettrine-sample--a { background-image: url("svg/A.svg"); }
+.lettrine--b, .lettrine-sample--b { background-image: url("svg/B.svg"); }
+.lettrine--c, .lettrine-sample--c { background-image: url("svg/C.svg"); }
+.lettrine--d, .lettrine-sample--d { background-image: url("svg/D.svg"); }
+.lettrine--e, .lettrine-sample--e { background-image: url("svg/E.svg"); }
+.lettrine--f, .lettrine-sample--f { background-image: url("svg/F.svg"); }
+.lettrine--g, .lettrine-sample--g { background-image: url("svg/G.svg"); }
+.lettrine--h, .lettrine-sample--h { background-image: url("svg/H.svg"); }
+.lettrine--i, .lettrine-sample--i { background-image: url("svg/I.svg"); }
+.lettrine--j, .lettrine-sample--j { background-image: url("svg/J.svg"); }
+.lettrine--k, .lettrine-sample--k { background-image: url("svg/K.svg"); }
+.lettrine--l, .lettrine-sample--l { background-image: url("svg/L.svg"); }
+.lettrine--m, .lettrine-sample--m { background-image: url("svg/M.svg"); }
+.lettrine--n, .lettrine-sample--n { background-image: url("svg/N.svg"); }
+.lettrine--o, .lettrine-sample--o { background-image: url("svg/O.svg"); }
+.lettrine--p, .lettrine-sample--p { background-image: url("svg/P.svg"); }
+.lettrine--q, .lettrine-sample--q { background-image: url("svg/Q.svg"); }
+.lettrine--r, .lettrine-sample--r { background-image: url("svg/R.svg"); }
+.lettrine--s, .lettrine-sample--s { background-image: url("svg/S.svg"); }
+.lettrine--t, .lettrine-sample--t { background-image: url("svg/T.svg"); }
+.lettrine--u, .lettrine-sample--u { background-image: url("svg/U.svg"); }
+.lettrine--v, .lettrine-sample--v { background-image: url("svg/V.svg"); }
+.lettrine--w, .lettrine-sample--w { background-image: url("svg/W.svg"); }
+.lettrine--x, .lettrine-sample--x { background-image: url("svg/X.svg"); }
+.lettrine--y, .lettrine-sample--y { background-image: url("svg/Y.svg"); }
+.lettrine--z, .lettrine-sample--z { background-image: url("svg/Z.svg"); }
+/* variante sobre : ajouter la classe lettrine--sobre */
+.lettrine--sobre.lettrine--a, .lettrine-sample--sobre.lettrine-sample--a { background-image: url("sobre/svg/A.svg"); }
+.lettrine--sobre.lettrine--b, .lettrine-sample--sobre.lettrine-sample--b { background-image: url("sobre/svg/B.svg"); }
+.lettrine--sobre.lettrine--c, .lettrine-sample--sobre.lettrine-sample--c { background-image: url("sobre/svg/C.svg"); }
+.lettrine--sobre.lettrine--d, .lettrine-sample--sobre.lettrine-sample--d { background-image: url("sobre/svg/D.svg"); }
+.lettrine--sobre.lettrine--e, .lettrine-sample--sobre.lettrine-sample--e { background-image: url("sobre/svg/E.svg"); }
+.lettrine--sobre.lettrine--f, .lettrine-sample--sobre.lettrine-sample--f { background-image: url("sobre/svg/F.svg"); }
+.lettrine--sobre.lettrine--g, .lettrine-sample--sobre.lettrine-sample--g { background-image: url("sobre/svg/G.svg"); }
+.lettrine--sobre.lettrine--h, .lettrine-sample--sobre.lettrine-sample--h { background-image: url("sobre/svg/H.svg"); }
+.lettrine--sobre.lettrine--i, .lettrine-sample--sobre.lettrine-sample--i { background-image: url("sobre/svg/I.svg"); }
+.lettrine--sobre.lettrine--j, .lettrine-sample--sobre.lettrine-sample--j { background-image: url("sobre/svg/J.svg"); }
+.lettrine--sobre.lettrine--k, .lettrine-sample--sobre.lettrine-sample--k { background-image: url("sobre/svg/K.svg"); }
+.lettrine--sobre.lettrine--l, .lettrine-sample--sobre.lettrine-sample--l { background-image: url("sobre/svg/L.svg"); }
+.lettrine--sobre.lettrine--m, .lettrine-sample--sobre.lettrine-sample--m { background-image: url("sobre/svg/M.svg"); }
+.lettrine--sobre.lettrine--n, .lettrine-sample--sobre.lettrine-sample--n { background-image: url("sobre/svg/N.svg"); }
+.lettrine--sobre.lettrine--o, .lettrine-sample--sobre.lettrine-sample--o { background-image: url("sobre/svg/O.svg"); }
+.lettrine--sobre.lettrine--p, .lettrine-sample--sobre.lettrine-sample--p { background-image: url("sobre/svg/P.svg"); }
+.lettrine--sobre.lettrine--q, .lettrine-sample--sobre.lettrine-sample--q { background-image: url("sobre/svg/Q.svg"); }
+.lettrine--sobre.lettrine--r, .lettrine-sample--sobre.lettrine-sample--r { background-image: url("sobre/svg/R.svg"); }
+.lettrine--sobre.lettrine--s, .lettrine-sample--sobre.lettrine-sample--s { background-image: url("sobre/svg/S.svg"); }
+.lettrine--sobre.lettrine--t, .lettrine-sample--sobre.lettrine-sample--t { background-image: url("sobre/svg/T.svg"); }
+.lettrine--sobre.lettrine--u, .lettrine-sample--sobre.lettrine-sample--u { background-image: url("sobre/svg/U.svg"); }
+.lettrine--sobre.lettrine--v, .lettrine-sample--sobre.lettrine-sample--v { background-image: url("sobre/svg/V.svg"); }
+.lettrine--sobre.lettrine--w, .lettrine-sample--sobre.lettrine-sample--w { background-image: url("sobre/svg/W.svg"); }
+.lettrine--sobre.lettrine--x, .lettrine-sample--sobre.lettrine-sample--x { background-image: url("sobre/svg/X.svg"); }
+.lettrine--sobre.lettrine--y, .lettrine-sample--sobre.lettrine-sample--y { background-image: url("sobre/svg/Y.svg"); }
+.lettrine--sobre.lettrine--z, .lettrine-sample--sobre.lettrine-sample--z { background-image: url("sobre/svg/Z.svg"); }

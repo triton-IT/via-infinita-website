@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+  <linearGradient id="panelGrad" x1="0" y1="0" x2="0.8" y2="1">
+    <stop offset="0" stop-color="#28231f"/>
+    <stop offset="1" stop-color="#14110f"/>
+  </linearGradient>
+  <radialGradient id="fieldGradS" cx="50%" cy="42%" r="72%">
+    <stop offset="0" stop-color="#24201c"/>
+    <stop offset="0.7" stop-color="#181512"/>
+    <stop offset="1" stop-color="#100e0c"/>
+  </radialGradient>
+  <linearGradient id="goldGrad" x1="0" y1="0" x2="0.55" y2="1">
+    <stop offset="0" stop-color="#fff3d0"/>
+    <stop offset="0.42" stop-color="#f5e8bd"/>
+    <stop offset="0.78" stop-color="#d7b06a"/>
+    <stop offset="1" stop-color="#9a7136"/>
+  </linearGradient>
+</defs>
+<rect x="10" y="10" width="492" height="492" rx="30" fill="url(#panelGrad)" stroke="#94866f" stroke-width="3"/>
+<rect x="23" y="23" width="466" height="466" rx="21" fill="none" stroke="#d7b06a" stroke-width="1.4" opacity="0.7"/>
+<rect x="31" y="31" width="450" height="450" rx="15" fill="none" stroke="#f5e8bd" stroke-width="1" opacity="0.2"/>
+<rect x="64" y="64" width="384" height="384" rx="14" fill="url(#fieldGradS)" stroke="#9a7136" stroke-width="1.4" opacity="0.9"/>
+<path d="M 64 112 C 67 86 86 67 112 64" fill="none" stroke="#d7b06a" stroke-width="2" stroke-linecap="round" opacity="0.85" transform="rotate(0 256 256)"/>
+<path d="M 64 112 C 67 86 86 67 112 64" fill="none" stroke="#d7b06a" stroke-width="2" stroke-linecap="round" opacity="0.85" transform="rotate(90 256 256)"/>
+<path d="M 64 112 C 67 86 86 67 112 64" fill="none" stroke="#d7b06a" stroke-width="2" stroke-linecap="round" opacity="0.85" transform="rotate(180 256 256)"/>
+<path d="M 64 112 C 67 86 86 67 112 64" fill="none" stroke="#d7b06a" stroke-width="2" stroke-linecap="round" opacity="0.85" transform="rotate(270 256 256)"/>
+<g transform="translate(135.57 406.00) scale(0.42857 -0.42857)">
+  <path d="M 52 0 L 298 0 C 415.08 0 510 88.65 510 198 C 510 288 402 354 336 384 C 392 424 436 512 436 568 C 436 640.9 358.99 700 264 700 L 52 700 L 52 684 C 85.12 684 98 667.2 98 628 L 98 72 C 98 32.8 85.12 16 52 16 L 52 0 Z M 184 362 L 304 362 C 370.27 362 424 289.92 424 201 C 424 112.08 370.27 40 304 40 L 188.59 40 C 185.44 48.31 184 58.9 184 72 L 184 362 Z M 184 398 L 184 628 C 184 641.1 185.44 651.69 188.59 660 L 266 660 C 311.29 660 348 601.35 348 529 C 348 456.65 311.29 398 266 398 L 184 398 Z" transform="translate(14 -16)" fill="#0b0908" opacity="0.55" stroke="#0b0908" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M 52 0 L 298 0 C 415.08 0 510 88.65 510 198 C 510 288 402 354 336 384 C 392 424 436 512 436 568 C 436 640.9 358.99 700 264 700 L 52 700 L 52 684 C 85.12 684 98 667.2 98 628 L 98 72 C 98 32.8 85.12 16 52 16 L 52 0 Z M 184 362 L 304 362 C 370.27 362 424 289.92 424 201 C 424 112.08 370.27 40 304 40 L 188.59 40 C 185.44 48.31 184 58.9 184 72 L 184 362 Z M 184 398 L 184 628 C 184 641.1 185.44 651.69 188.59 660 L 266 660 C 311.29 660 348 601.35 348 529 C 348 456.65 311.29 398 266 398 L 184 398 Z" fill="url(#goldGrad)" stroke="#5a3f1d" stroke-width="2.2" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+</g>
+</svg>

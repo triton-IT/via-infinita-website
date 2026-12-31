@@ -1,3 +1,5 @@
+@import url("lettrines/lettrines.css");
+
 /* ==========================================================================
    ARS AETERNA — site identity
    Source: ars-aeterna-design-system/tokens/tokens.css + docs/charte-ui.md
@@ -5,25 +7,17 @@
    ========================================================================== */
 
 @font-face {
-  font-family: "Space Mono";
-  src: url("fonts/space-mono-400.woff2") format("woff2");
+  font-family: "Ars Aeterna";
+  src: url("fonts/ars-aeterna-regular.woff2?v=3") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "Cinzel";
-  src: url("fonts/cinzel-400.woff2") format("woff2");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Space Mono";
-  src: url("fonts/space-mono-700.woff2") format("woff2");
-  font-weight: 700;
+  font-family: "Ars Aeterna";
+  src: url("fonts/ars-aeterna-semibold.woff2?v=3") format("woff2");
+  font-weight: 500 700;
   font-style: normal;
   font-display: swap;
 }
@@ -55,8 +49,8 @@
   --copper: #cda776;
   --danger: #f87171;
 
-  --font-display: "Segoe UI", "Helvetica Neue", "Arial Nova", Arial, sans-serif;
-  --font-mono: "Space Mono", "SFMono-Regular", "Cascadia Mono", Consolas, monospace;
+  --font-display: "Ars Aeterna", Georgia, "Times New Roman", serif;
+  --font-mono: "Ars Aeterna", Georgia, "Times New Roman", serif;
 
   --header-h: 72px;
   --wrap: 1360px;
@@ -330,7 +324,7 @@ ol {
 
 .brand__wordmark {
   color: var(--gold-deep);
-  font-family: "Cinzel", var(--font-mono);
+  font-family: var(--font-display);
   font-size: 13px;
   font-weight: 400;
   letter-spacing: 0.22em;
@@ -574,13 +568,14 @@ ol {
   margin: clamp(22px, 3.5vh, 38px) 0 clamp(20px, 3vh, 30px);
   font-size: clamp(4.2rem, 10.2vw, 9.6rem);
   font-weight: 600;
-  letter-spacing: -0.065em;
+  letter-spacing: 0;
   line-height: 0.84;
   text-wrap: balance;
 }
 
 .hero__title span {
   display: block;
+  white-space: nowrap;
 }
 
 .hero__title .dot {
@@ -589,9 +584,9 @@ ol {
 }
 
 .hero__title--poem {
-  font-size: clamp(3.35rem, 6.2vw, 5.6rem);
-  line-height: 0.88;
-  letter-spacing: -0.06em;
+  font-size: clamp(3.05rem, 4.8vw, 4.4rem);
+  line-height: 0.94;
+  letter-spacing: 0.02em;
 }
 
 .hero__lede {
@@ -967,7 +962,7 @@ section[id],
   max-width: 19ch;
   font-size: clamp(1.9rem, 3.4vw, 3rem);
   font-weight: 600;
-  letter-spacing: -0.045em;
+  letter-spacing: 0;
   line-height: 0.98;
   text-wrap: balance;
 }
@@ -1009,7 +1004,7 @@ section[id],
 .manifesto__statement {
   font-size: clamp(1.8rem, 3.6vw, 3.25rem);
   font-weight: 500;
-  letter-spacing: -0.04em;
+  letter-spacing: 0;
   line-height: 1.08;
   text-wrap: balance;
 }
@@ -1108,7 +1103,7 @@ section[id],
   display: block;
   font-size: clamp(1.3rem, 2vw, 1.85rem);
   font-weight: 500;
-  letter-spacing: -0.035em;
+  letter-spacing: 0;
   line-height: 1.05;
   transition: color 0.18s var(--ease);
 }
@@ -1228,7 +1223,7 @@ section[id],
   margin-bottom: 10px;
   font-size: clamp(1.65rem, 3vw, 2.6rem);
   font-weight: 500;
-  letter-spacing: -0.04em;
+  letter-spacing: 0;
   line-height: 1;
   transition: color 0.18s var(--ease);
 }
@@ -1295,7 +1290,7 @@ section[id],
 .download__name {
   font-size: 1.15rem;
   font-weight: 500;
-  letter-spacing: -0.02em;
+  letter-spacing: 0;
   line-height: 1.2;
 }
 
@@ -1386,7 +1381,7 @@ section[id],
   margin-top: auto;
   font-size: 1.1rem;
   font-weight: 500;
-  letter-spacing: -0.02em;
+  letter-spacing: 0;
 }
 
 .foundation__role {
@@ -1484,7 +1479,7 @@ section[id],
   margin-bottom: 10px;
   font-size: clamp(1.2rem, 1.8vw, 1.55rem);
   font-weight: 500;
-  letter-spacing: -0.025em;
+  letter-spacing: 0;
 }
 
 .principle__body {
@@ -1530,7 +1525,7 @@ section[id],
 .status__title {
   font-size: clamp(1.1rem, 1.7vw, 1.4rem);
   font-weight: 500;
-  letter-spacing: -0.02em;
+  letter-spacing: 0;
 }
 
 .status__body {
@@ -1563,7 +1558,7 @@ section[id],
   max-width: 15ch;
   font-size: clamp(1.9rem, 3.8vw, 3.4rem);
   font-weight: 600;
-  letter-spacing: -0.055em;
+  letter-spacing: 0;
   line-height: 0.95;
   text-wrap: balance;
 }
@@ -1610,7 +1605,7 @@ section[id],
   color: var(--ink);
   font-size: clamp(1.6rem, 3vw, 2.8rem);
   font-weight: 500;
-  letter-spacing: -0.04em;
+  letter-spacing: 0;
   line-height: 1.08;
   text-wrap: balance;
 }
@@ -1839,7 +1834,7 @@ section[id],
   margin: 18px 0 22px;
   font-size: clamp(2.8rem, 6vw, 5.4rem);
   font-weight: 600;
-  letter-spacing: -0.06em;
+  letter-spacing: 0;
   line-height: 0.9;
   text-wrap: balance;
 }
@@ -2416,7 +2411,7 @@ section[id],
 .via-type span {
   font-size: clamp(5rem, 10vw, 8rem);
   font-weight: 600;
-  letter-spacing: -0.08em;
+  letter-spacing: 0;
   line-height: 0.8;
   color: var(--ink);
   transform: translateY(4px);
@@ -2575,7 +2570,7 @@ section[id],
   max-width: 20ch;
   font-size: clamp(1.65rem, 3vw, 2.8rem);
   font-weight: 500;
-  letter-spacing: -0.04em;
+  letter-spacing: 0;
   line-height: 1.02;
   text-wrap: balance;
 }
@@ -2608,7 +2603,7 @@ section[id],
   color: var(--ink);
   font-size: clamp(1.25rem, 2.2vw, 1.95rem);
   font-weight: 400;
-  letter-spacing: -0.03em;
+  letter-spacing: 0;
   line-height: 1.22;
   text-wrap: balance;
 }
@@ -2659,7 +2654,7 @@ section[id],
   color: var(--ink);
   font-size: 1.06rem;
   font-weight: 500;
-  letter-spacing: -0.015em;
+  letter-spacing: 0;
 }
 
 .cap__body {
@@ -2774,7 +2769,7 @@ section[id],
   gap: 16px;
   font-size: clamp(1.5rem, 2.6vw, 2.25rem);
   font-weight: 500;
-  letter-spacing: -0.04em;
+  letter-spacing: 0;
   line-height: 1;
   transition: color 0.18s var(--ease);
 }
@@ -2820,7 +2815,7 @@ section[id],
   color: var(--gold);
   font-size: 1.15rem;
   font-weight: 500;
-  letter-spacing: -0.01em;
+  letter-spacing: 0;
   line-height: 1.4;
 }
 
@@ -2874,7 +2869,7 @@ section[id],
   margin-bottom: 8px;
   font-size: 1.05rem;
   font-weight: 500;
-  letter-spacing: -0.015em;
+  letter-spacing: 0;
 }
 
 .refusal__body {
@@ -2922,7 +2917,7 @@ section[id],
   margin-bottom: 18px;
   font-size: clamp(2.4rem, 5.6vw, 5rem);
   font-weight: 600;
-  letter-spacing: -0.05em;
+  letter-spacing: 0;
   line-height: 0.95;
   text-wrap: balance;
 }
@@ -2937,7 +2932,7 @@ section[id],
   color: var(--ink);
   font-size: 1.1rem;
   font-weight: 500;
-  letter-spacing: -0.015em;
+  letter-spacing: 0;
 }
 
 .legal__body p {
@@ -2995,7 +2990,7 @@ section[id],
   }
 
   .hero__title--poem {
-    font-size: clamp(3.35rem, 6.8vw, 5.6rem);
+    font-size: clamp(2.5rem, 4.5vw, 4rem);
   }
 
   .foundation__grid {
@@ -3136,7 +3131,7 @@ section[id],
   }
 
   .hero__title--poem {
-    font-size: clamp(3.35rem, 12vw, 6rem);
+    font-size: clamp(2.6rem, 8.4vw, 5rem);
   }
 
   .reticle {
@@ -3243,11 +3238,11 @@ section[id],
 @media (max-width: 680px) {
   .hero__title {
     font-size: clamp(3.1rem, 17.5vw, 5.6rem);
-    letter-spacing: -0.07em;
+    letter-spacing: 0;
   }
 
   .hero__title--poem {
-    font-size: clamp(2.6rem, 13vw, 4.4rem);
+    font-size: clamp(1.9rem, 10vw, 3.4rem);
   }
 
   .hero__meta {
@@ -3715,7 +3710,7 @@ code {
   color: var(--ink);
   font-size: clamp(3.4rem, 6.2vw, 4.9rem);
   font-weight: 600;
-  letter-spacing: -0.08em;
+  letter-spacing: 0;
   line-height: 0.8;
   transform: translateY(4px);
 }
@@ -3898,7 +3893,7 @@ code {
   color: var(--ink);
   font-size: clamp(1.1rem, 1.5vw, 1.32rem);
   font-weight: 500;
-  letter-spacing: -0.025em;
+  letter-spacing: 0;
   line-height: 1.15;
 }
 
@@ -3946,7 +3941,7 @@ code {
   max-width: 22ch;
   font-size: clamp(1.25rem, 2vw, 1.7rem);
   font-weight: 500;
-  letter-spacing: -0.03em;
+  letter-spacing: 0;
   line-height: 1.1;
   text-wrap: balance;
 }
@@ -4086,5 +4081,43 @@ code {
   .brand__mark {
     width: 30px;
     height: 30px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Titres en Capitalis : capitales romaines pour retrouver l'esprit inscrit
+   -------------------------------------------------------------------------- */
+h1,
+h2,
+h3,
+.hero__title,
+.section-head__title,
+.manifesto__statement,
+.closing__title,
+.page-hero__title,
+.product-section__title,
+.suite__name,
+.catalogue__name,
+.download__name,
+.next-product__name,
+.contact-lead,
+.lexicon__term,
+.status__title {
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+}
+
+@media (max-width: 680px) {
+  .hero__title {
+    letter-spacing: 0.01em;
+  }
+
+  .hero__title--poem {
+    font-size: clamp(1.7rem, 9.2vw, 3.4rem);
+    letter-spacing: 0.012em;
+  }
+
+  .page-hero__title {
+    letter-spacing: 0.015em;
   }
 }

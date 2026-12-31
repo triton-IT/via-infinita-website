@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+  <linearGradient id="panelGrad" x1="0" y1="0" x2="0.8" y2="1">
+    <stop offset="0" stop-color="#28231f"/>
+    <stop offset="1" stop-color="#14110f"/>
+  </linearGradient>
+  <radialGradient id="fieldGradS" cx="50%" cy="42%" r="72%">
+    <stop offset="0" stop-color="#24201c"/>
+    <stop offset="0.7" stop-color="#181512"/>
+    <stop offset="1" stop-color="#100e0c"/>
+  </radialGradient>
+  <linearGradient id="goldGrad" x1="0" y1="0" x2="0.55" y2="1">
+    <stop offset="0" stop-color="#fff3d0"/>
+    <stop offset="0.42" stop-color="#f5e8bd"/>
+    <stop offset="0.78" stop-color="#d7b06a"/>
+    <stop offset="1" stop-color="#9a7136"/>
+  </linearGradient>
+</defs>
+<rect x="10" y="10" width="492" height="492" rx="30" fill="url(#panelGrad)" stroke="#94866f" stroke-width="3"/>
+<rect x="23" y="23" width="466" height="466" rx="21" fill="none" stroke="#d7b06a" stroke-width="1.4" opacity="0.7"/>
+<rect x="31" y="31" width="450" height="450" rx="15" fill="none" stroke="#f5e8bd" stroke-width="1" opacity="0.2"/>
+<rect x="64" y="64" width="384" height="384" rx="14" fill="url(#fieldGradS)" stroke="#9a7136" stroke-width="1.4" opacity="0.9"/>
+<path d="M 64 112 C 67 86 86 67 112 64" fill="none" stroke="#d7b06a" stroke-width="2" stroke-linecap="round" opacity="0.85" transform="rotate(0 256 256)"/>
+<path d="M 64 112 C 67 86 86 67 112 64" fill="none" stroke="#d7b06a" stroke-width="2" stroke-linecap="round" opacity="0.85" transform="rotate(90 256 256)"/>
+<path d="M 64 112 C 67 86 86 67 112 64" fill="none" stroke="#d7b06a" stroke-width="2" stroke-linecap="round" opacity="0.85" transform="rotate(180 256 256)"/>
+<path d="M 64 112 C 67 86 86 67 112 64" fill="none" stroke="#d7b06a" stroke-width="2" stroke-linecap="round" opacity="0.85" transform="rotate(270 256 256)"/>
+<g transform="translate(91.04 372.66) scale(0.37453 -0.37453)">
+  <path d="M 400 712 C 206.7 712 50 549.93 50 350 C 50 160.93 190.14 5.72 368.84 -10.59 C 383.02 -20.43 396.61 -31.82 413.8 -38.24 C 438.8 -47.58 466.66 -67.73 495.66 -73.57 C 501.87 -74.82 508.42 -76.26 515.17 -77.74 C 539.98 -83.18 567.66 -89.26 592.29 -89 C 623.62 -88.67 663.42 -81.07 693.42 -74.4 C 723.42 -67.74 754.76 -47.4 778.43 -37.74 C 802.09 -28.07 811.59 -3.78 830.92 6.22 L 829.08 9.78 C 809.75 -0.22 789.24 3.4 765.57 -6.26 C 741.91 -15.93 712.58 -18.93 682.58 -25.6 C 652.58 -32.26 623.05 -34.67 591.71 -35 C 588.93 -35.03 586.18 -35.06 583.46 -35.1 C 555.56 -35.44 530.76 -35.75 504.34 -30.43 C 475.34 -24.6 447.2 -25.09 422.2 -15.76 C 418.32 -14.31 414.49 -13.02 410.69 -11.83 C 599.05 -5.99 750 153.77 750 350 C 750 549.93 593.3 712 400 712 Z M 400 672 C 545.8 672 664 527.84 664 350 C 664 172.16 545.8 28 400 28 C 254.2 28 136 172.16 136 350 C 136 527.84 254.2 672 400 672 Z" transform="translate(14 -16)" fill="#0b0908" opacity="0.55" stroke="#0b0908" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M 400 712 C 206.7 712 50 549.93 50 350 C 50 160.93 190.14 5.72 368.84 -10.59 C 383.02 -20.43 396.61 -31.82 413.8 -38.24 C 438.8 -47.58 466.66 -67.73 495.66 -73.57 C 501.87 -74.82 508.42 -76.26 515.17 -77.74 C 539.98 -83.18 567.66 -89.26 592.29 -89 C 623.62 -88.67 663.42 -81.07 693.42 -74.4 C 723.42 -67.74 754.76 -47.4 778.43 -37.74 C 802.09 -28.07 811.59 -3.78 830.92 6.22 L 829.08 9.78 C 809.75 -0.22 789.24 3.4 765.57 -6.26 C 741.91 -15.93 712.58 -18.93 682.58 -25.6 C 652.58 -32.26 623.05 -34.67 591.71 -35 C 588.93 -35.03 586.18 -35.06 583.46 -35.1 C 555.56 -35.44 530.76 -35.75 504.34 -30.43 C 475.34 -24.6 447.2 -25.09 422.2 -15.76 C 418.32 -14.31 414.49 -13.02 410.69 -11.83 C 599.05 -5.99 750 153.77 750 350 C 750 549.93 593.3 712 400 712 Z M 400 672 C 545.8 672 664 527.84 664 350 C 664 172.16 545.8 28 400 28 C 254.2 28 136 172.16 136 350 C 136 527.84 254.2 672 400 672 Z" fill="url(#goldGrad)" stroke="#5a3f1d" stroke-width="2.2" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+</g>
+</svg>

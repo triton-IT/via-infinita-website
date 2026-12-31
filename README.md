@@ -37,7 +37,8 @@ donnée n’est stockée sur le site.
 │   ├── site.js                # navigation, révélation, contact, année
 │   ├── via-infinita.png       # icône officielle de l’application
 │   ├── favicon.svg            # favicon officiel de l’application
-│   └── fonts/                 # Space Mono + Cinzel (SIL OFL)
+│   ├── fonts/                 # Ars Aeterna (SIL OFL) + licence
+│   └── lettrines/             # lettrines A–Z (SVG enluminé + sobre) et CSS
 ├── .github/workflows/pages.yml
 ├── robots.txt
 └── README.md
@@ -73,8 +74,9 @@ Le thème reprend celui du site `ars-aeterna-website` et du dépôt
 - or champagne `#f5e8bd`, or profond `#d7b06a` ;
 - gris chauds pour le texte secondaire ;
 - angles nets, filets fins, ombres sobres ;
-- `Cinzel` pour le wordmark `VIA·INFINITA` ;
-- `Space Mono` pour les étiquettes, index et données ;
+- `Ars Aeterna` (Capitalis 0.7) pour tous les textes, titres, étiquettes et données ;
+- titres composés en capitales Capitalis (esprit inscrit romain), minuscules humanistes réservées au texte courant ;
+- lettrines sobres pour l’ouverture du texte ;
 - plaques techniques, grandes compositions typographiques, or réservé aux
   accents et aux états.
 
@@ -105,9 +107,6 @@ le pied de page, sert de `apple-touch-icon` et illustre la section « Essayer »
 
 ## Licence des polices
 
-`Space Mono` est distribué sous SIL Open Font License 1.1. Le texte de licence
-est dans `assets/fonts/OFL.txt`.
+La police du site est **Ars Aeterna** (Capitalis 0.7), distribuée sous SIL Open Font License 1.1. Les fichiers embarqués sont `assets/fonts/ars-aeterna-regular.woff2` (texte) et `assets/fonts/ars-aeterna-semibold.woff2` (titres, graisses 500–700), la licence dans `assets/fonts/OFL.txt`.
 
-`Cinzel` est également sous SIL Open Font License 1.1 ; le fichier embarqué est
-`assets/fonts/cinzel-400.woff2`, la licence dans
-`assets/fonts/OFL-cinzel.txt`.
+Les lettrines sont des SVG originaux dérivés des capitales Capitalis ; la feuille de style `assets/lettrines/lettrines.css` fournit les classes `.lettrine`, `.lettrine--a` … `--z` et la variante `.lettrine--sobre`.
