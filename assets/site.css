@@ -8,7 +8,7 @@
 
 @font-face {
   font-family: "Ars Aeterna";
-  src: url("fonts/ars-aeterna-regular.woff2?v=6") format("woff2");
+  src: url("fonts/ars-aeterna-regular.woff2?v=7") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -16,7 +16,7 @@
 
 @font-face {
   font-family: "Ars Aeterna";
-  src: url("fonts/ars-aeterna-semibold.woff2?v=6") format("woff2");
+  src: url("fonts/ars-aeterna-semibold.woff2?v=7") format("woff2");
   font-weight: 500 700;
   font-style: normal;
   font-display: swap;
